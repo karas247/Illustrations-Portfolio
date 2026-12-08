@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Портфоліо ілюстраторки</title>
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Yeseva+One&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+<header>
+    <div class="container">
+        <a href="#hero" class="logo">
+            <img src="assets/logo.png" alt="Логотип Кіра">
+        </a>
+
+        <nav>
+            <ul>
+                <li><a href="#hero">Головна</a></li>
+                <li><a href="#projects">Проєкти</a></li>
+                <li><a href="#gallery">Галерея</a></li>
+                <li><a href="#about">Про мене</a></li>
+                <li><a href="#contacts">Контакти</a></li>
+            </ul>
+        </nav>
+
+        <a href="#contacts" class="contact-button">Write me</a>
+    </div>
+</header>
+
+<section id="hero">
+    <div class="container hero-container">
+
+        <div class="hero-text">
+            <p class="hero-subtitle">Кіра | ілюстраторка</p>
+
+            <h1>Створюю живі ілюстрації від руки</h1>
+
+            <p class="hero-description">
+                Допомагаю брендам та проєктам підкреслити особливість
+                завдяки унікальній ручній графіці
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#contacts" class="hero-button">Write me</a>
+                <a href="#projects" class="hero-button">Portfolio</a>
+            </div>
+        </div>
+
+        <img src="assets/star.png" alt="" class="hero-star">
+        <img src="assets/star.png" alt="" class="hero-star hero-star-second">
+        <img src="assets/star.png" alt="" class="hero-star hero-star-third">
+
+        <img src="assets/hero.png"
+             alt="Ілюстрація для головного екрана"
+             class="hero-image">
+
+    </div>
+</section>
+
+
+<section id="projects">
+    <div class="projects-container">
+
+        <div class="projects-intro">
+            <p>Мої творчі роботи</p>
+            <p>Ілюстрації, створені з любов'ю до деталей</p>
+            <p>Кожна робота має свою історію</p>
+        </div>
+
+        <div class="projects-grid">
+
+            <!-- Проєкт 1 -->
+            <article class="project-card">
+                <img src="assets/project-1.png"
+                     alt="Fashion-ілюстрація міського стилю">
+
+                <div class="project-info">
+                    <h3>За межами відомого</h3>
+                    <p>Фантастична ілюстрація про подорож незвіданими світами, сповненими таємниць та пригод</p>
+
+                    <div class="project-tags">
+                        <span>Фанстастика</span>
+                        <span>Цифрове мистецтво</span>
+                    </div>
+
+                    <a href="#">Дивитися проєкт →</a>
+                </div>
+            </article>
+
+            <!-- Проєкт 2 -->
+            <article class="project-card">
+                <img src="assets/project-2.png"
+                     alt="Художній цифровий колаж">
+
+                <div class="project-info">
+                    <h3>Фрагменти футуризму</h3>
+                    <p>Неонове місто, у якому сучасна архітектура поєднується з яскравими кольорами та атмосферою нічного життя.</p>
+
+                    <div class="project-tags">
+                        <span>Кіберпанк</span>
+                        <span>Концепт-арт</span>
+                    </div>
+
+                    <a href="#">Дивитися проєкт →</a>
+                </div>
+            </article>
+
+            <!-- Проєкт 3 -->
+            <article class="project-card">
+                <img src="assets/project-3.png"
+                     alt="Ілюстрація, виконана аквареллю та тушшю">
+
+                <div class="project-info">
+                    <h3>Мить спокою</h3>
+                    <p>Пейзаж, що передає красу гірської природи, тепле світло заходу сонця та гармонію навколишнього світу.</p>
+
+                    <div class="project-tags">
+                        <span>Пейзаж</span>
+                        <span>Цифровий пейзаж</span>
+                    </div>
+                        <a href="#">Дивитися проєкт →</a>
+
+                </div>
+            </article>
+
+            <!-- Проєкт 4 -->
+            <article class="project-card">
+                <img src="assets/project-4.png"
+                     alt="Концептуальна графічна ілюстрація">
+
+                <div class="project-info">
+                    <h3>Таємний сад</h3>
+                    <p>Незвичайна художня композиція з фантастичними рослинами, химерними формами та насиченими кольорами.</p>
+
+                    <div class="project-tags">
+                        <span>Концепт-арт</span>
+                        <span>Графічне мистецтво</span>
+                    </div>
+
+                    <a href="#">Дивитися проєкт →</a>
+                </div>
+            </article>
+
+        </div>
+    </div>
+</section>
+
+<section id="gallery">
+    <div class="gallery-container">
+
+        <div class="gallery-intro">
+            <p>Галерея</p>
+            <h2>Більше моїх ілюстрацій</h2>
+            <p>Творчість у різних стилях та настроях</p>
+        </div>
+
+        <div id="galleryCarousel" class="carousel slide" data-bs-ride="false">
+
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#galleryCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Слайд 1"></button>
+                <button type="button" data-bs-target="#galleryCarousel" data-bs-slide-to="1" aria-label="Слайд 2"></button>
+                <button type="button" data-bs-target="#galleryCarousel" data-bs-slide-to="2" aria-label="Слайд 3"></button>
+            </div>
+
+            <div class="carousel-inner">
+<div class="carousel-item active">
+    <img src="https://images.unsplash.com/photo-1541961017774-22349e4a1262?w=1200" class="d-block w-100" alt="Абстрактний живопис">
+</div>
+
+<div class="carousel-item">
+    <img src="https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?w=1200" class="d-block w-100" alt="Художня картина">
+</div>
+
+<div class="carousel-item">
+    <img src="https://images.unsplash.com/photo-1577083552431-6e5fd01aa342?w=1200" class="d-block w-100" alt="Мистецька композиція">
+</div>
+            </div>
+
+            <button class="carousel-control-prev" type="button" data-bs-target="#galleryCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Попереднє</span>
+            </button>
+
+            <button class="carousel-control-next" type="button" data-bs-target="#galleryCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Наступне</span>
+            </button>
+
+        </div>
+    </div>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<!-- ABOUT -->
+
+<section id="about">
+    <div class="about-container">
+
+        <img src="assets/about_me.png" alt="Творча робота ілюстраторки" class="about-image">
+        <img src="assets/star.png" alt="" class="about-star">
+        <img src="assets/star.png" alt="" class="about-star about-star-second">
+        <img src="assets/star.png" alt="" class="about-star about-star-third">
+        <div class="about-content">
+            <p class="about-subtitle">Про мене</p>
+
+            <h2>Творчість у кожній деталі</h2>
+
+            <p class="about-text">
+                У своїй творчості я люблю передавати ідеї та емоції через малюнки, 
+                експериментувати з кольорами, формами й різними художніми техніками. 
+            </p>
+
+            <p class="about-text">
+                Для мене ілюстрація — це можливість поглянути на
+                звичайні речі по-новому та створити щось особливе.
+                Я постійно розвиваю свої навички, шукаю натхнення
+                та пробую нові підходи до творчості.
+            </p>
+
+            <h3 class="skills-title">Мої навички</h3>
+
+            <div class="skills-grid">
+                <div class="skill-item">Цифрова ілюстрація</div>
+                <div class="skill-item">Малювання від руки</div>
+                <div class="skill-item">Робота з кольором</div>
+                <div class="skill-item">Композиція</div>
+                <div class="skill-item">Візуальне оповідання</div>
+            </div>
+        </div>
+
+    </div>
+</section>
+<!-- CONTACTS -->
+
+<section id="contacts">
+    <div class="contacts-container">
+
+        <div class="contacts-intro">
+            <p class="contacts-subtitle">Зв'язок</p>
+            <h2>Давайте знайомитися!</h2>
+            <p class="contacts-description">
+                Маєте ідею або пропозицію для співпраці?
+                Буду рада поспілкуватися та створити щось цікаве разом!
+            </p>
+        </div>
+
+        <div class="contacts-grid">
+
+            <div class="contact-card">
+                <div class="contact-icon">✉</div>
+                <div>
+                    <h3>Електронна пошта</h3>
+                    <a href="mailto:kapustaakiraa@gmail.com">
+                        kapustaakiraa@gmail.com
+                    </a>
+                </div>
+            </div>
+
+            <div class="contact-card">
+                <div class="contact-icon">◎</div>
+                <div>
+                    <h3>Instagram</h3>
+                    <a href="https://www.instagram.com/ffuyu_mii/" target="_blank">Мій профіль</a>
+                </div>
+            </div>
+
+            <div class="contact-card">
+                <div class="contact-icon">✎</div>
+                <div>
+                    <h3>Behance</h3>
+                    <a href="#" target="_blank">Мої роботи</a>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="contacts-socials">
+            <h3>Знайти мене також можна тут</h3>
+
+            <div class="social-links">
+                <a href="https://www.instagram.com/ffuyu_mii/" target="_blank">Instagram</a>
+                <a href="#" target="_blank">Behance</a>
+                <a href="https://pin.it/5v4at7tRX" target="_blank">Pinterest</a>
+            </div>
+        </div>
+
+    </div>
+</section>
+</body>
+<!-- FOOTER -->
+
+<footer>
+    <div class="footer-container">
+
+        <div class="footer-logo">
+            <img src="assets/logo.png" alt="Логотип Кіри">
+            <p>Create. Inspire. Grow.</p>
+        </div>
+
+        <div class="footer-navigation">
+            <h3>Навігація</h3>
+            <a href="#hero">Головна</a>
+            <a href="#projects">Проєкти</a>
+            <a href="#gallery">Галерея</a>
+            <a href="#about">Про мене</a>
+            <a href="#contacts">Контакти</a>
+        </div>
+
+        <div class="footer-links">
+            <h3>Мої роботи</h3>
+            <a href="#">Портфоліо</a>
+            <a href="#">Творчість</a>
+            <a href="#">Співпраця</a>
+        </div>
+
+        <div class="footer-socials">
+            <h3>Стежити за мною</h3>
+            <a href="#">Instagram</a>
+            <a href="#">Behance</a>
+            <a href="#">Pinterest</a>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 Кіра. Усі права захищені.</p>
+    </div>
+</footer>
+</html>             
+    
